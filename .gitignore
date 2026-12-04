@@ -1,0 +1,28 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+py_env/
+.venv/
+venv/
+
+# Airflow runtime files
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+logs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store

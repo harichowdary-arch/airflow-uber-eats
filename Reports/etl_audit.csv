@@ -1,0 +1,8 @@
+metric,value,definition
+input_rows,100000.0,Rows read from raw file
+rejected_rows,642.0,Rows rejected; categories can overlap
+output_rows,99358.0,Rows in analytics dataset
+output_columns,37.0,Columns including engineered features
+exact_duplicates_in_input,0.0,Exact duplicate rows in input
+fare_q33,7.5,Lower fare-category threshold
+fare_q67,12.5,Upper fare-category threshold

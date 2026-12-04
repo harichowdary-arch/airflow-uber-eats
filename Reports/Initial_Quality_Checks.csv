@@ -1,0 +1,11 @@
+check,count,description
+raw_rows,100000,Total rows in source CSV
+raw_columns,19,Original source columns (derived duration excluded)
+exact_duplicate_rows,0,Exact full-row duplicates
+missing_cells_original,0,Missing cells in original CSV
+invalid_timestamps,0,Pickup or drop-off timestamp could not be parsed
+nonpositive_duration,33,Drop-off is at or before pickup
+nonpositive_distance,584,Trip distance is zero or negative
+negative_fare,70,Negative fare amount
+negative_total,70,Negative total amount
+passenger_outside_1_6,3,Passenger count outside 1–6
